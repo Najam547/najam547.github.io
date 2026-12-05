@@ -28,20 +28,3 @@ python3 -m http.server 8000
 ```
 
 Then open `http://localhost:8000` in your browser.
-
-## Publishing to GitHub Pages (`https://najam547.github.io/`)
-
-1. Create a **public** repository on GitHub named **`najam547.github.io`** under the `Najam547` account.
-2. Initialize Git inside this project folder and push to `main`:
-   ```bash
-   git init
-   git branch -M main
-   git add .
-   git commit -m "Deploy personal portfolio website"
-   git remote add origin https://github.com/Najam547/najam547.github.io.git
-   git push -u origin main
-   ```
-3. On GitHub, open **Settings → Pages**.
-4. Under **Build and deployment → Source**, choose **Deploy from a branch**.
-5. Select branch **`main`** and folder **`/ (root)`**, then click **Save**.
-6. Wait 1–2 minutes and visit **`https://najam547.github.io/`**.
